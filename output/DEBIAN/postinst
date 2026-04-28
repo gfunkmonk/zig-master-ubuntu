@@ -1,0 +1,12 @@
+#!/bin/sh
+set -e
+
+ZIG_BIN="/usr/lib/zig/master/zig"
+
+if [ -f "$ZIG_BIN" ]; then
+    update-alternatives --install /usr/bin/zig zig "$ZIG_BIN" 100
+fi
+
+exit 0
+
+
